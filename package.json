@@ -1,0 +1,13 @@
+{
+  "name": "aws-assignment-6",
+  "version": "1.0.0",
+  "description": "AWS Assignment 6 Application",
+  "main": "app/server.js",
+  "scripts": {
+    "start": "node app/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
+
